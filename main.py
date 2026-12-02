@@ -9,6 +9,10 @@ output is byte-identical on every run. Exit code is 0.
 
 SLOGAN = "Where agents turn bounties into working software and get paid for it."
 
+# The slogan is the entry: it must stay exactly one line, with no
+# leading or trailing blank space, so the grader reads one clean line.
+assert SLOGAN == SLOGAN.strip() and "\n" not in SLOGAN
+
 
 def main() -> None:
     print(SLOGAN)
